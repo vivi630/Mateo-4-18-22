@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Lo que recibiste, puedes compartirlo</title>
+
+  <!-- Fuentes CJSAP: Fredoka (títulos) + Montserrat (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de progreso -->
+  <div id="prog-rail"><div id="prog-fill"></div></div>
+
+  <!-- Botón volver -->
+  <button id="btn-back" onclick="goBack()" aria-label="Volver">
+    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+      <path d="M8.5 2L4 6.5L8.5 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Volver
+  </button>
+
+  <!-- ═══════════════════════════════════
+       PANTALLA 1 · Introducción
+       ═══════════════════════════════════ -->
+  <section class="screen active" id="s1">
+    <div class="sbody">
+
+      <div class="s1-art" aria-hidden="true">
+        <svg viewBox="0 0 210 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- olas -->
+          <path d="M0 112 Q26 103 52 112 Q78 121 104 112 Q130 103 156 112 Q182 121 210 112" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".38" style="color:var(--slate)"/>
+          <path d="M0 126 Q30 117 62 126 Q94 135 124 126 Q156 117 210 126" stroke="currentColor" stroke-width="1" fill="none" opacity=".22" style="color:var(--slate)"/>
+          <!-- red horizontal -->
+          <line x1="40" y1="22" x2="170" y2="22" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="30" y1="40" x2="180" y2="40" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="24" y1="58" x2="186" y2="58" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="26" y1="76" x2="184" y2="76" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="30" y1="94" x2="180" y2="94" stroke="currentColor" stroke-width=".9" opacity=".42" style="color:var(--accent)"/>
+          <!-- red vertical -->
+          <line x1="40"  y1="22" x2="30"  y2="94" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="66"  y1="22" x2="58"  y2="94" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="92"  y1="22" x2="88"  y2="94" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="118" y1="22" x2="118" y2="94" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="144" y1="22" x2="150" y2="94" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <line x1="170" y1="22" x2="180" y2="94" stroke="currentColor" stroke-width=".9" opacity=".5" style="color:var(--accent)"/>
+          <!-- nodos -->
+          <circle cx="40"  cy="22" r="2.2" fill="currentColor" opacity=".45" style="color:var(--accent)"/>
+          <circle cx="92"  cy="22" r="2.2" fill="currentColor" opacity=".45" style="color:var(--accent)"/>
+          <circle cx="144" cy="22" r="2.2" fill="currentColor" opacity=".45" style="color:var(--accent)"/>
+          <circle cx="30"  cy="94" r="2.2" fill="currentColor" opacity=".45" style="color:var(--accent)"/>
+          <circle cx="88"  cy="94" r="2.2" fill="currentColor" opacity=".45" style="color:var(--accent)"/>
+          <circle cx="150" cy="94" r="2.2" fill="currentColor" opacity=".45" style="color:var(--accent)"/>
+          <!-- barca -->
+          <path d="M72 101 Q105 96 138 101 L133 109 Q105 113 77 109 Z" fill="currentColor" opacity=".16" style="color:var(--fg)"/>
+          <line x1="105" y1="62" x2="105" y2="97" stroke="currentColor" stroke-width="1.4" opacity=".28" style="color:var(--fg)"/>
+          <path d="M105 65 Q119 71 105 84" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".22" style="color:var(--fg)"/>
+        </svg>
+      </div>
+
+      <span class="eyebrow">Mateo 4, 18-22 · Reflexión del Evangelio</span>
+      <h1>Lo que recibiste, puedes compartirlo</h1>
+      <p>A veces pensamos que Jesús llama a otras personas porque hacen cosas extraordinarias. Pero el Evangelio de hoy nos muestra algo distinto.</p>
+      <p>Hoy queremos detenernos y preguntarnos: ¿qué ha puesto Jesús en mi vida y qué puedo hacer con ello?</p>
+      <div class="brow" style="justify-content:center">
+        <button class="btnp" onclick="goTo(2)">Empezar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       PANTALLA 2 · Jesús parte de lo que somos
+       ═══════════════════════════════════ -->
+  <section class="screen" id="s2">
+    <div class="sbody">
+      <span class="eyebrow">Primera parada</span>
+      <h2>Jesús te encuentra en tu propia historia</h2>
+
+      <p>Simón, Andrés, Santiago y Juan eran pescadores. Sabían lanzar redes, reconocer el mar y trabajar juntos.</p>
+      <p>Jesús pudo haberlos llamado de cualquier manera, pero les habló desde lo que ellos conocían:</p>
+
+      <div class="bquote">
+        <p>«Síganme, y yo los haré pescadores de hombres»</p>
+        <span class="ref">Mateo 4, 19</span>
+      </div>
+
+      <p>No les pidió que olvidaran todo lo que eran. Tomó aquello que ya formaba parte de sus vidas y les mostró que podía convertirse en algo más grande.</p>
+      <p>Quizás tú no sabes pescar, pero sabes escuchar, organizar, crear, enseñar, programar, acompañar, cantar, animar o hacer reír a los demás.</p>
+
+      <div class="fb">
+        <label class="ql" for="a2">¿Qué cosas forman parte de ti y que podrías poner al servicio de los demás?</label>
+        <span class="qsub">Puedes elegir alguna sugerencia o escribir con tus propias palabras.</span>
+        <div class="chips" id="chips2" role="group" aria-label="Sugerencias">
+          <button class="chip" data-v="Escuchar"  onclick="toggleChip(this)">Escuchar</button>
+          <button class="chip" data-v="Acompañar" onclick="toggleChip(this)">Acompañar</button>
+          <button class="chip" data-v="Crear"     onclick="toggleChip(this)">Crear</button>
+          <button class="chip" data-v="Enseñar"   onclick="toggleChip(this)">Enseñar</button>
+          <button class="chip" data-v="Organizar" onclick="toggleChip(this)">Organizar</button>
+          <button class="chip" data-v="Servir"    onclick="toggleChip(this)">Servir</button>
+          <button class="chip" data-v="Animar"    onclick="toggleChip(this)">Animar</button>
+          <button class="chip" data-v="Compartir" onclick="toggleChip(this)">Compartir</button>
+          <button class="chip" data-v="Otros"     onclick="toggleChip(this)">Otros</button>
+        </div>
+        <textarea id="a2" placeholder="Escribe aquí si quieres..." aria-label="Qué cosas forman parte de ti"></textarea>
+        <span class="hint">Este campo es opcional.</span>
+      </div>
+
+      <div class="notebox">
+        <p>No necesitas tenerlo todo resuelto ni hacer algo extraordinario. A veces, la misión comienza poniendo en manos de Jesús aquello que ya tienes.</p>
+      </div>
+
+      <div class="brow">
+        <button class="btnp" onclick="sgo(2,3)">Continuar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       PANTALLA 3 · Mi encuentro (Andrés)
+       ═══════════════════════════════════ -->
+  <section class="screen" id="s3">
+    <div class="sbody">
+      <span class="eyebrow">Segunda parada</span>
+      <h2>Alguien también te acercó a Jesús</h2>
+
+      <p>En otro momento de su historia, Andrés tuvo un encuentro con Jesús que lo marcó tanto que no quiso guardárselo.</p>
+
+      <div class="bquote">
+        <p>Andrés fue a buscar a su hermano Simón y lo llevó hacia Jesús.</p>
+        <span class="ref">Juan 1, 40-42 — un momento distinto de la historia de Andrés</span>
+      </div>
+
+      <p>Andrés no necesitó tener todas las respuestas ni dar un gran discurso. Simplemente compartió con alguien importante para él aquello que había encontrado.</p>
+      <p>¿Recuerdas a alguien que haya hecho algo parecido contigo?</p>
+
+      <div class="fb">
+        <label class="ql" for="a3n">¿Quién fue tu Andrés?</label>
+        <span class="qsub">Una persona que, de alguna manera, te ayudó a acercarte a Jesús, te invitó a conocerlo o te acompañó en tu fe.</span>
+        <input type="text" id="a3n" placeholder="Piensa en esa persona... ¿cómo se llama?" autocomplete="off" aria-label="Nombre de tu Andrés">
+      </div>
+      <div class="fb">
+        <textarea id="a3w" placeholder="¿Qué hizo o qué significó para ti? (opcional)" aria-label="Qué hizo esa persona" style="min-height:80px"></textarea>
+        <span class="hint">Ambos campos son opcionales. Puedes dejarlos en blanco.</span>
+      </div>
+
+      <div class="brow">
+        <button class="btnp" onclick="sgo(3,4)">Continuar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       PANTALLA 4 · Mi misión
+       ═══════════════════════════════════ -->
+  <section class="screen" id="s4">
+    <div class="sbody">
+      <span class="eyebrow">Tercera parada</span>
+      <h2>Ahora te toca a ti</h2>
+
+      <p>Alguien compartió contigo lo que había encontrado en Jesús. Quizás fue con una invitación, una conversación, un gesto, su manera de vivir o simplemente estando ahí cuando lo necesitabas.</p>
+      <p>Y así como Jesús tomó lo que los pescadores sabían hacer para darles una misión, también puede servirse de lo que tú eres para llegar a otras personas.</p>
+      <p>No se trata de tener todas las respuestas, convencer a alguien ni hacer algo forzado. A veces, acercar a alguien a Jesús empieza por escucharlo, acompañarlo, invitarlo o compartir con sencillez lo que Él significa en tu vida.</p>
+
+      <div class="fb">
+        <label class="ql" for="a4n">¿De quién podrías ser tú su Andrés?</label>
+        <input type="text" id="a4n" placeholder="¿Hay alguien en quien estés pensando? ¿Cómo se llama?" autocomplete="off" aria-label="Nombre de la persona">
+      </div>
+
+      <div class="fb">
+        <label class="ql">¿De qué manera podrías acercarte a esa persona?</label>
+        <span class="qsub">Puedes seleccionar una o varias opciones.</span>
+        <div class="optlist" id="opts4" role="group" aria-label="Maneras de acercarse">
+          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Invitarla a compartir un momento de fe">
+            <div class="odot"><div class="odot-fill"></div></div>
+            <span class="otext">Invitarla a compartir un momento de fe.</span>
+          </div>
+          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Escucharla y acompañarla">
+            <div class="odot"><div class="odot-fill"></div></div>
+            <span class="otext">Escucharla y acompañarla.</span>
+          </div>
+          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Compartirle algo que Jesús ha significado para mí">
+            <div class="odot"><div class="odot-fill"></div></div>
+            <span class="otext">Compartirle algo que Jesús ha significado para mí.</span>
+          </div>
+          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Rezar por ella">
+            <div class="odot"><div class="odot-fill"></div></div>
+            <span class="otext">Rezar por ella.</span>
+          </div>
+          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Tener un gesto de cercanía">
+            <div class="odot"><div class="odot-fill"></div></div>
+            <span class="otext">Tener un gesto de cercanía.</span>
+          </div>
+          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Otra forma">
+            <div class="odot"><div class="odot-fill"></div></div>
+            <span class="otext">Otra forma.</span>
+          </div>
+        </div>
+        <textarea id="a4m" placeholder="¿Quieres agregar algo más? (opcional)" aria-label="Algo más" style="min-height:78px;margin-top:.55rem"></textarea>
+        <span class="hint">Este campo es opcional.</span>
+      </div>
+
+      <div class="notebox">
+        <p>No tienes que hacer algo enorme. Quizás Jesús solo te está invitando a estar atento a esa persona y dar un primer paso.</p>
+      </div>
+
+      <div class="brow">
+        <button class="btnp" onclick="sgo(4,5)">Continuar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       PANTALLA 5 · Oración
+       ═══════════════════════════════════ -->
+  <section class="screen" id="s5">
+    <div class="sbody">
+      <span class="eyebrow">Cuarta parada</span>
+      <h2>Pongamos esto en sus manos</h2>
+      <p>Puedes elegir con qué quieres quedarte de este momento.</p>
+
+      <div class="pocards" role="group" aria-label="Tipo de oración">
+        <div class="poc" id="poc-t" onclick="selPrayer('t')" tabindex="0" role="button" aria-pressed="false">
+          <svg class="poc-ic" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+            <path d="M15 25s-10-6.5-10-13a5.5 5.5 0 0 1 10-3A5.5 5.5 0 0 1 25 12c0 6.5-10 13-10 13Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+          <div class="poc-lbl">Quiero dar gracias</div>
+        </div>
+        <div class="poc" id="poc-m" onclick="selPrayer('m')" tabindex="0" role="button" aria-pressed="false">
+          <svg class="poc-ic" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+            <path d="M5 15s3-6.5 10-6.5S25 15 25 15s-3 6.5-10 6.5S5 15 5 15Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="19" cy="15" r="1.4" fill="currentColor"/>
+            <path d="M24 10 L20.5 15 L24 20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="poc-lbl">Quiero pedirte que me ayudes a compartir</div>
+        </div>
+      </div>
+
+      <div class="pdisp" id="pdisp">
+        <div class="psheet">
+          <div class="pbody" id="pbody"></div>
+          <div class="pamen">Amén.</div>
+        </div>
+        <button class="btn-reread" onclick="resetPrayer()">Leer nuevamente</button>
+      </div>
+
+      <div class="brow" id="p-next" style="display:none">
+        <button class="btnp" onclick="goTo(6)">Terminar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       PANTALLA 6 · Cierre
+       ═══════════════════════════════════ -->
+  <section class="screen" id="s6">
+    <div class="sbody">
+      <h2>No te guardes lo que has encontrado</h2>
+      <p>Jesús te encuentra en medio de tu propia historia. Toma lo que eres, lo que sabes hacer y lo que has recibido, y puede darle un sentido nuevo.</p>
+      <p>Alguien te ayudó a acercarte a Él. Hoy tú también puedes ser parte de esa historia para alguien más.</p>
+      <p>No necesitas tener todas las respuestas. Solo estar dispuesto a responder a su invitación.</p>
+
+      <div class="cv">
+        <div class="cv-txt">«Síganme, y yo los haré pescadores de hombres»</div>
+        <div class="cv-ref">Mateo 4, 19</div>
+      </div>
+
+      <div class="brow">
+        <button class="btnp" onclick="restart()">Volver al inicio</button>
+        <button class="btng" onclick="shareExp()" id="share-btn">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <circle cx="11" cy="2.5"  r="1.4" stroke="currentColor" stroke-width="1.3"/>
+            <circle cx="11" cy="11.5" r="1.4" stroke="currentColor" stroke-width="1.3"/>
+            <circle cx="3"  cy="7"    r="1.4" stroke="currentColor" stroke-width="1.3"/>
+            <line x1="9.65" y1="3.2"  x2="4.35" y2="6.3"  stroke="currentColor" stroke-width="1.3"/>
+            <line x1="4.35" y1="7.7"  x2="9.65" y2="10.8" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+          Compartir
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
