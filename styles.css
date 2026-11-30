@@ -133,11 +133,11 @@ h1, h2 {
   text-wrap: balance;
   letter-spacing: 0.01em;
 }
-h1 { font-size: clamp(2.2rem, 7vw, 3rem); font-weight: 700; line-height: 1.1; margin-bottom: 1.2rem; }
-h2 { font-size: clamp(1.7rem, 5vw, 2.1rem); font-weight: 600; line-height: 1.2; margin-bottom: 1.2rem; }
+h1 { font-size: clamp(2.5rem, 8vw, 3.4rem); font-weight: 700; line-height: 1.1; margin-bottom: 1.2rem; }
+h2 { font-size: clamp(2rem, 6vw, 2.5rem); font-weight: 600; line-height: 1.2; margin-bottom: 1.2rem; }
 
 p {
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   line-height: 1.82;
   color: var(--fg-mid);
   margin-bottom: 0.85rem;
@@ -147,7 +147,7 @@ p:last-child { margin-bottom: 0; }
 .eyebrow {
   display: block;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -167,7 +167,7 @@ p:last-child { margin-bottom: 0; }
   font-family: 'Montserrat', sans-serif;
   font-style: italic;
   font-weight: 400;
-  font-size: 1.08rem;
+  font-size: 1.18rem;
   color: var(--fg);
   margin: 0;
   line-height: 1.65;
@@ -175,7 +175,7 @@ p:last-child { margin-bottom: 0; }
 .bquote .ref {
   font-family: 'Montserrat', sans-serif;
   font-style: normal;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   color: var(--muted);
   margin-top: 0.4rem;
   display: block;
@@ -189,7 +189,7 @@ p:last-child { margin-bottom: 0; }
   padding: 0.9rem 1.1rem;
   margin: 1.3rem 0;
 }
-.notebox p { font-size: 1rem; font-style: italic; color: var(--fg-mid); margin: 0; }
+.notebox p { font-size: 1.1rem; font-style: italic; color: var(--fg-mid); margin: 0; }
 
 /* ── FORM ── */
 .fb { margin-top: 1.4rem; }
@@ -198,7 +198,7 @@ p:last-child { margin-bottom: 0; }
 label.ql {
   display: block;
   font-family: 'Fredoka', sans-serif;
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 600;
   color: var(--fg);
   margin-bottom: 0.45rem;
@@ -208,7 +208,7 @@ label.ql {
 .qsub {
   display: block;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.88rem;
+  font-size: 1rem;
   color: var(--muted);
   margin-bottom: 0.7rem;
   font-style: italic;
@@ -220,7 +220,7 @@ textarea, input[type="text"] {
   border-radius: 10px;
   padding: 0.75rem 0.88rem;
   font-family: 'Montserrat', sans-serif;
-  font-size: 1rem;
+  font-size: 1.1rem;
   color: var(--fg);
   outline: none;
   transition: border-color 0.2s;
@@ -229,7 +229,7 @@ textarea, input[type="text"] {
 textarea { min-height: 95px; }
 textarea:focus, input[type="text"]:focus { border-color: var(--accent); }
 ::placeholder { color: var(--muted); opacity: 0.7; }
-.hint { font-size: 0.82rem; color: var(--muted); margin-top: 0.32rem; display: block; }
+.hint { font-size: 0.92rem; color: var(--muted); margin-top: 0.32rem; display: block; }
 
 /* ── CHIPS ── */
 .chips { display: flex; flex-wrap: wrap; gap: 0.42rem; margin-bottom: 0.8rem; }
@@ -239,7 +239,7 @@ textarea:focus, input[type="text"]:focus { border-color: var(--accent); }
   border: 1.5px solid var(--border);
   background: transparent;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.88rem;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--fg-mid);
   cursor: pointer;
@@ -287,7 +287,7 @@ textarea:focus, input[type="text"]:focus { border-color: var(--accent); }
   transition: opacity 0.15s;
 }
 .opt.on .odot-fill { opacity: 1; }
-.otext { font-size: 1rem; color: var(--fg); line-height: 1.35; }
+.otext { font-size: 1.1rem; color: var(--fg); line-height: 1.35; }
 
 /* ── BUTTONS ── */
 .btnp {
@@ -360,7 +360,7 @@ textarea:focus, input[type="text"]:focus { border-color: var(--accent); }
 .poc-ic { width: 30px; height: 30px; margin: 0 auto 0.55rem; color: var(--accent); display: block; }
 .poc-lbl {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.9rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--fg);
   line-height: 1.4;
@@ -389,7 +389,7 @@ textarea:focus, input[type="text"]:focus { border-color: var(--accent); }
   height: 3px;
   background: linear-gradient(90deg, var(--accent) 0%, var(--olive) 100%);
 }
-.pbody { font-family: 'Montserrat', sans-serif; font-size: 1.05rem; line-height: 1.9; color: var(--fg); }
+.pbody { font-family: 'Montserrat', sans-serif; font-size: 1.15rem; line-height: 1.9; color: var(--fg); }
 .pamen {
   font-family: 'Fredoka', sans-serif;
   font-size: 1.1rem;
