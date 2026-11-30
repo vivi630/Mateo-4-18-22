@@ -361,6 +361,14 @@ textarea:focus, input[type="text"]:focus { border-color: var(--accent); }
   gap: 0.8rem;
   margin: 1.4rem 0;
 }
+.spotify-player {
+  display: block;
+  width: 100%;
+  margin: 1.2rem 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--paper);
+}
 .poc {
   background: var(--paper);
   border: 2px solid var(--border);

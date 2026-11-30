@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Lo que recibiste, puedes compartirlo</title>
+  <title>Mateo 4, 18-22</title>
 
   <!-- Fuentes CJSAP: Fredoka (títulos) + Montserrat (cuerpo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@
     Volver
   </button>
 
-  <!-- ═══════════════════════════════════
+  <!-- ══════════════════════════════════
        PANTALLA 1 · Introducción
        ═══════════════════════════════════ -->
   <section class="screen active" id="s1">
@@ -76,8 +76,9 @@
         </svg>
       </div>
 
-      <span class="s1-eyebrow">Mateo 4, 18-22 · Reflexión del Evangelio</span>
-      <h1>Lo que recibiste,<br>puedes compartirlo</h1>
+      <span class="s1-eyebrow">Reflexión del Evangelio de hoy · 30/11/2026</span>
+      <h1>El llamado de los<br>primeros discipulos</h1>
+      <span class="s1-eyebrow">Mateo 4, 18-22</span>
       <p class="s1-intro">A veces pensamos que Jesús llama a otras personas porque hacen cosas extraordinarias. Pero el Evangelio de hoy nos muestra algo distinto.</p>
       <button class="s1-btn" onclick="goTo(2)">Empezar</button>
     </div>
@@ -88,40 +89,47 @@
        ═══════════════════════════════════ -->
   <section class="screen" id="s2">
     <div class="sbody">
-      <span class="eyebrow">Primera parada</span>
-      <h2>Jesús te encuentra en tu propia historia</h2>
+      <span class="eyebrow">Evangelio según San Mateo 4, 18-22</span>
+      <h2>El llamado de los primeros discipulos</h2>
+      
+      <p>Una vez que Jesús caminaba por la ribera del mar de Galilea, vio a dos hermanos, Simón, llamado después Pedro, y Andrés, los cuales estaban echando las redes al mar, porque eran pescadores. Jesús les dijo: “Síganme y los haré pescadores de hombres”. Ellos inmediatamente dejaron las redes y lo siguieron.</p>
+      <p>Pasando más adelante, vio a otros dos hermanos, Santiago y Juan, hijos de Zebedeo, que estaban con su padre en la barca, remendando las redes, y los llamó también. Ellos, dejando enseguida la barca y a su padre, lo siguieron.</p>
 
-      <p>Simón, Andrés, Santiago y Juan eran pescadores. Sabían lanzar redes, reconocer el mar y trabajar juntos.</p>
-      <p>Jesús pudo haberlos llamado de cualquier manera, pero les habló desde lo que ellos conocían:</p>
+      <h2>Jesús parte de lo que somos</h2>
+      <p>Simón, Andrés, Santiago y Juan eran pescadores. Ellos sabían lanzar redes, reconocer el mar y trabajar juntos.</p>
+      <p>No eran personas con habilidades "extraordinarias", ni devotos que paraban rezando en el templo.</p>
+      <p>Pero Él se acercó a estos hombres "comunes y corrientes" y les dijo:</p>
 
       <div class="bquote">
         <p>«Síganme, y yo los haré pescadores de hombres»</p>
         <span class="ref">Mateo 4, 19</span>
       </div>
 
-      <p>No les pidió que olvidaran todo lo que eran. Tomó aquello que ya formaba parte de sus vidas y les mostró que podía convertirse en algo más grande.</p>
-      <p>Quizás tú no sabes pescar, pero sabes escuchar, organizar, crear, enseñar, programar, acompañar, cantar, animar o hacer reír a los demás.</p>
+      <p>Jesús les habló en un lenguaje comprensible para ellos y no les pidió que olvidaran todo lo que eran.</p>
+      <p>Él utilizó lo que ya formaba parte de sus vidas y les mostró que podía convertirse en algo mucho más grande.</p>
+      <p>Quizás la pesca no es lo tuyo, pero si el arte, la ciencia, los números, la música o los negocios.</p>
 
       <div class="fb">
-        <label class="ql" for="a2">¿Qué cosas forman parte de ti y que podrías poner al servicio de los demás?</label>
-        <span class="qsub">Puedes elegir alguna sugerencia o escribir con tus propias palabras.</span>
+        <label class="ql" for="a2">¿Qué cosas forman parte de ti y podrías poner al servicio de los demás?</label>
+        <span class="qsub">Elige alguna de estas opciones y describelo!</span>
         <div class="chips" id="chips2" role="group" aria-label="Sugerencias">
           <button class="chip" data-v="Escuchar"  onclick="toggleChip(this)">Escuchar</button>
-          <button class="chip" data-v="Acompañar" onclick="toggleChip(this)">Acompañar</button>
+          <button class="chip" data-v="Ayudar" onclick="toggleChip(this)">Ayudar</button>
           <button class="chip" data-v="Crear"     onclick="toggleChip(this)">Crear</button>
           <button class="chip" data-v="Enseñar"   onclick="toggleChip(this)">Enseñar</button>
           <button class="chip" data-v="Organizar" onclick="toggleChip(this)">Organizar</button>
-          <button class="chip" data-v="Servir"    onclick="toggleChip(this)">Servir</button>
+          <button class="chip" data-v="Investigar"    onclick="toggleChip(this)">Investigar</button>
           <button class="chip" data-v="Animar"    onclick="toggleChip(this)">Animar</button>
           <button class="chip" data-v="Compartir" onclick="toggleChip(this)">Compartir</button>
           <button class="chip" data-v="Otros"     onclick="toggleChip(this)">Otros</button>
         </div>
-        <textarea id="a2" placeholder="Escribe aquí si quieres..." aria-label="Qué cosas forman parte de ti"></textarea>
-        <span class="hint">Este campo es opcional.</span>
+        <textarea id="a2" placeholder="*Es anónimo asi que anímate a escribir jeje*" aria-label="Qué cosas forman parte de ti"></textarea>
       </div>
 
       <div class="notebox">
-        <p>No necesitas tenerlo todo resuelto ni hacer algo extraordinario. A veces, la misión comienza poniendo en manos de Jesús aquello que ya tienes.</p>
+        <p style="font-weight: bold;">Y no necesitas sentirte 100% preparado o listo</p>
+        <p>"No fueron rápidos y dispuestos porque habían recibido una orden, sino porque habían sido atraídos por el amor. Los buenos compromisos no son suficientes para seguir a Jesús, sino que es necesario escuchar su llamada todos los días. Sólo Él, que nos conoce y nos ama hasta el final, nos hace salir al mar de la vida."</p>
+        <p style="text-align: right;">~ Papa Francisco</p>
       </div>
 
       <div class="brow">
@@ -135,27 +143,26 @@
        ═══════════════════════════════════ -->
   <section class="screen" id="s3">
     <div class="sbody">
-      <span class="eyebrow">Segunda parada</span>
+      <span class="eyebrow">Mensaje extra</span>
       <h2>Alguien también te acercó a Jesús</h2>
 
-      <p>En otro momento de su historia, Andrés tuvo un encuentro con Jesús que lo marcó tanto que no quiso guardárselo.</p>
+      <p>En otro momento de su historia, Andrés tuvo un encuentro con Jesús que lo marcó tanto que quiso compartirlo con su hermano Simón.</p>
 
       <div class="bquote">
         <p>Andrés fue a buscar a su hermano Simón y lo llevó hacia Jesús.</p>
-        <span class="ref">Juan 1, 40-42 — un momento distinto de la historia de Andrés</span>
+        <span class="ref">Juan 1, 40-42</span>
       </div>
 
-      <p>Andrés no necesitó tener todas las respuestas ni dar un gran discurso. Simplemente compartió con alguien importante para él aquello que había encontrado.</p>
-      <p>¿Recuerdas a alguien que haya hecho algo parecido contigo?</p>
+      <p>Un Andrés quizas confundido y sin un gran discurso pero por sobre todo lleno de gracia, fue a compartir con alguien importante para él eso que había encontrado.</p>
+      <p>¿Se te viene a la mente alguien que haya hecho algo parecido contigo?</p>
 
       <div class="fb">
-        <label class="ql" for="a3n">¿Quién fue tu Andrés?</label>
-        <span class="qsub">Una persona que, de alguna manera, te ayudó a acercarte a Jesús, te invitó a conocerlo o te acompañó en tu fe.</span>
+        <label class="ql" for="a3n">¿Quién fue mi Andrés?</label>
+        <span class="qsub">Una persona que, de alguna manera, te ayudó a acercarte a Jesús, te invitó a conocerlo o te acompañó en ese descubrimiento.</span>
         <input type="text" id="a3n" placeholder="Piensa en esa persona... ¿cómo se llama?" autocomplete="off" aria-label="Nombre de tu Andrés">
       </div>
       <div class="fb">
-        <textarea id="a3w" placeholder="¿Qué hizo o qué significó para ti? (opcional)" aria-label="Qué hizo esa persona" style="min-height:80px"></textarea>
-        <span class="hint">Ambos campos son opcionales. Puedes dejarlos en blanco.</span>
+        <textarea id="a3w" placeholder="¿Qué hizo o qué significó para ti?" aria-label="Qué hizo esa persona" style="min-height:80px"></textarea>
       </div>
 
       <div class="brow">
@@ -169,53 +176,48 @@
        ═══════════════════════════════════ -->
   <section class="screen" id="s4">
     <div class="sbody">
-      <span class="eyebrow">Tercera parada</span>
-      <h2>Ahora te toca a ti</h2>
+      <span class="eyebrow">Ahora te toca a ti</span>
+      <h2>¿Puedo ser yo ese Andrés para alguien más?</h2>
 
-      <p>Alguien compartió contigo lo que había encontrado en Jesús. Quizás fue con una invitación, una conversación, un gesto, su manera de vivir o simplemente estando ahí cuando lo necesitabas.</p>
-      <p>Y así como Jesús tomó lo que los pescadores sabían hacer para darles una misión, también puede servirse de lo que tú eres para llegar a otras personas.</p>
-      <p>No se trata de tener todas las respuestas, convencer a alguien ni hacer algo forzado. A veces, acercar a alguien a Jesús empieza por escucharlo, acompañarlo, invitarlo o compartir con sencillez lo que Él significa en tu vida.</p>
+      <p>Alguien compartió contigo lo que había encontrado en Jesús. Tal vez con una invitación, una conversación, su manera de vivir o simplemente estando ahí cuando lo necesitaste.</p>
+      <p>Y así tal cual como Jesús utilizó lo que los pescadores sabían hacer para darles una misión, también puede servirse de lo que tú eres para llegar a otras personas.</p>
+      <p>Yy, de nuevo, no se trata de "estar preparado", convencer a alguien ni forzar algo. A veces, acercar a alguien a Jesús empieza por escucharlo, acompañarlo, invitarlo o compartir alguito de lo que Él significa en tu vida.</p>
 
       <div class="fb">
         <label class="ql" for="a4n">¿De quién podrías ser tú su Andrés?</label>
-        <input type="text" id="a4n" placeholder="¿Hay alguien en quien estés pensando? ¿Cómo se llama?" autocomplete="off" aria-label="Nombre de la persona">
+        <input type="text" id="a4n" placeholder="¿Hay alguien que se te vino a la cabeza? ¿Cómo se llama?" autocomplete="off" aria-label="Nombre de la persona">
       </div>
 
       <div class="fb">
         <label class="ql">¿De qué manera podrías acercarte a esa persona?</label>
-        <span class="qsub">Puedes seleccionar una o varias opciones.</span>
+        <span class="qsub">Puedes seleccionar lo que quieras!</span>
         <div class="optlist" id="opts4" role="group" aria-label="Maneras de acercarse">
           <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Invitarla a compartir un momento de fe">
             <div class="odot"><div class="odot-fill"></div></div>
-            <span class="otext">Invitarla a compartir un momento de fe.</span>
+            <span class="otext">Invitarla a compartir un momento con Dios</span>
           </div>
           <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Escucharla y acompañarla">
             <div class="odot"><div class="odot-fill"></div></div>
-            <span class="otext">Escucharla y acompañarla.</span>
+            <span class="otext">Escucharla y acompañarla</span>
           </div>
           <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Compartirle algo que Jesús ha significado para mí">
             <div class="odot"><div class="odot-fill"></div></div>
-            <span class="otext">Compartirle algo que Jesús ha significado para mí.</span>
+            <span class="otext">Compartirle algo que Jesús ha significado para mí</span>
           </div>
           <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Rezar por ella">
             <div class="odot"><div class="odot-fill"></div></div>
-            <span class="otext">Rezar por ella.</span>
-          </div>
-          <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Tener un gesto de cercanía">
-            <div class="odot"><div class="odot-fill"></div></div>
-            <span class="otext">Tener un gesto de cercanía.</span>
+            <span class="otext">Rezar por ella</span>
           </div>
           <div class="opt" onclick="toggleOpt(this)" tabindex="0" role="checkbox" aria-checked="false" data-v="Otra forma">
             <div class="odot"><div class="odot-fill"></div></div>
-            <span class="otext">Otra forma.</span>
+            <span class="otext">Otra forma</span>
           </div>
         </div>
-        <textarea id="a4m" placeholder="¿Quieres agregar algo más? (opcional)" aria-label="Algo más" style="min-height:78px;margin-top:.55rem"></textarea>
-        <span class="hint">Este campo es opcional.</span>
+        <textarea id="a4m" placeholder="Aquí puedes describirlo más" aria-label="Algo más" style="min-height:78px;margin-top:.55rem"></textarea>
       </div>
 
       <div class="notebox">
-        <p>No tienes que hacer algo enorme. Quizás Jesús solo te está invitando a estar atento a esa persona y dar un primer paso.</p>
+        <p>Recuerda que no tienes que hacer algo enorme. Quizás ésto es solo una invitación a dar un primer paso.</p>
       </div>
 
       <div class="brow">
@@ -229,9 +231,19 @@
        ═══════════════════════════════════ -->
   <section class="screen" id="s5">
     <div class="sbody">
-      <span class="eyebrow">Cuarta parada</span>
-      <h2>Pongamos esto en sus manos</h2>
-      <p>Puedes elegir con qué quieres quedarte de este momento.</p>
+      <span class="eyebrow">#Fin</span>
+      <h2>Ahora te invito a orar un ratito sobre lo que hemos reflexionado</h2>
+      <p>Aquí te dejo 2 opciones de oración, pero puedes hacer la tuya también!</p>
+      <iframe
+        class="spotify-player"
+        title="Reproductor de Spotify"
+        src="https://open.spotify.com/embed/track/1SASzgF542pYKLyE8U4wi6?utm_source=generator"
+        width="100%"
+        height="152"
+        frameBorder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
 
       <div class="pocards" role="group" aria-label="Tipo de oración">
         <div class="poc" id="poc-t" onclick="selPrayer('t')" tabindex="0" role="button" aria-pressed="false">
@@ -246,7 +258,7 @@
             <circle cx="19" cy="15" r="1.4" fill="currentColor"/>
             <path d="M24 10 L20.5 15 L24 20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-          <div class="poc-lbl">Quiero pedirte que me ayudes a compartir</div>
+          <div class="poc-lbl">Quiero pedirte que me ayudes a ser discipulo</div>
         </div>
       </div>
 
@@ -255,42 +267,10 @@
           <div class="pbody" id="pbody"></div>
           <div class="pamen">Amén.</div>
         </div>
-        <button class="btn-reread" onclick="resetPrayer()">Leer nuevamente</button>
       </div>
 
       <div class="brow" id="p-next" style="display:none">
-        <button class="btnp" onclick="goTo(6)">Terminar</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════
-       PANTALLA 6 · Cierre
-       ═══════════════════════════════════ -->
-  <section class="screen" id="s6">
-    <div class="sbody">
-      <h2>No te guardes lo que has encontrado</h2>
-      <p>Jesús te encuentra en medio de tu propia historia. Toma lo que eres, lo que sabes hacer y lo que has recibido, y puede darle un sentido nuevo.</p>
-      <p>Alguien te ayudó a acercarte a Él. Hoy tú también puedes ser parte de esa historia para alguien más.</p>
-      <p>No necesitas tener todas las respuestas. Solo estar dispuesto a responder a su invitación.</p>
-
-      <div class="cv">
-        <div class="cv-txt">«Síganme, y yo los haré pescadores de hombres»</div>
-        <div class="cv-ref">Mateo 4, 19</div>
-      </div>
-
-      <div class="brow">
         <button class="btnp" onclick="restart()">Volver al inicio</button>
-        <button class="btng" onclick="shareExp()" id="share-btn">
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-            <circle cx="11" cy="2.5"  r="1.4" stroke="currentColor" stroke-width="1.3"/>
-            <circle cx="11" cy="11.5" r="1.4" stroke="currentColor" stroke-width="1.3"/>
-            <circle cx="3"  cy="7"    r="1.4" stroke="currentColor" stroke-width="1.3"/>
-            <line x1="9.65" y1="3.2"  x2="4.35" y2="6.3"  stroke="currentColor" stroke-width="1.3"/>
-            <line x1="4.35" y1="7.7"  x2="9.65" y2="10.8" stroke="currentColor" stroke-width="1.3"/>
-          </svg>
-          Compartir
-        </button>
       </div>
     </div>
   </section>

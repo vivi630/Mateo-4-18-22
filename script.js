@@ -124,12 +124,28 @@ function buildPrayer(type) {
 
   if (type === 't') {
     return n3
-      ? `Señor Jesús:<br><br>Gracias por poner en mi camino a personas que me han acercado a Ti.<br><br>Gracias por <strong>${n3}</strong> y por su manera de acompañarme, por las veces que me invitó, me escuchó o me ayudó a encontrarte.<br><br>Bendice su vida y ayúdame a reconocer todo el bien que has hecho llegar a mí a través de los demás.`
-      : `Señor Jesús:<br><br>Gracias por poner en mi camino a personas que me han acercado a Ti.<br><br>Gracias por quienes me acompañaron, me invitaron o me ayudaron a encontrarte.<br><br>Bendice sus vidas y ayúdame a reconocer todo el bien que has hecho llegar a mí a través de los demás.`;
+      ? `Señor,<br>
+      Quiero agradecerte por poner en mi camino a personas que me han acercado a Ti.<br>
+      Gracias por <strong>${n3}</strong>, por su vida y por la forma en que, a través de su compañía, sus palabras y sus gestos, me ha permitido conocerte un poquito más, quizás sin siquiera darse cuenta.<br>
+      Te pido que lo/la sigas acompañando y que nunca le falten personas que también le ayuden a acercarte a Ti una vez más.<br>
+      Y gracias porque me recuerdas que no siempre llegas a mi vida de formas extraordinarias, sino a través de quienes me rodean.`
+      : `Señor,<br>
+      Quiero agradecerte por poner en mi camino a personas que me han acercado a Ti.<br>
+      Gracias por quienes, a través de su compañía, sus palabras y sus gestos, me han permitido conocerte un poquito más, quizás sin siquiera darse cuenta.<br>
+      Te pido que los sigas acompañando y que, así como fueron instrumentos tuyos en mi vida, también puedan seguir encontrándote en quienes los rodean.<br>
+      Y gracias porque me recuerdas que no siempre llegas a mi de formas extraordinarias, sino a través de las personas con las que comparto cada día.`;
   } else {
     return n4
-      ? `Señor Jesús:<br><br>Gracias por las personas que has puesto en mi camino y que me han ayudado a conocerte.<br><br>Hoy quiero pedirte que también puedas servirte de mí para llegar a otros.<br><br>Enséñame a estar atento, a acercarme sin miedo, a escuchar y a compartir con sencillez aquello que he encontrado en Ti.<br><br>Te encomiendo especialmente a <strong>${n4}</strong>. Que mi vida también pueda ser un puente para que alguien más te encuentre.`
-      : `Señor Jesús:<br><br>Gracias por las personas que has puesto en mi camino y que me han ayudado a conocerte.<br><br>Hoy quiero pedirte que también puedas servirte de mí para llegar a otros.<br><br>Enséñame a estar atento, a acercarme sin miedo, a escuchar y a compartir con sencillez aquello que he encontrado en Ti.<br><br>Que mi vida también pueda ser un puente para que alguien más te encuentre.`;
+      ? `Señor,<br>
+      Gracias por llamarme, por encontrarte conmigo en medio de mi vida y por confiar en mí, incluso cuando no sé muy bien qué puedo ofrecerte.<br>
+      Hoy quiero pedirte que también puedas hacerme instrumento Tuyo para llegar a otros.<br>
+      Enséñame a estar atento, a acercarme sin miedo, a escuchar y a compartir con sencillez todo lo que he encontrado en Ti.<br>
+      Y te pido especialmente por <strong>${n4}</strong>, y que mi vida pueda ser un camino para que él/ella te encuentre.`
+      : `Señor,<br>
+      Gracias por llamarme, por encontrarte conmigo en medio de mi vida y por confiar en mí, incluso cuando no sé muy bien qué puedo ofrecerte.<br>
+      Hoy quiero pedirte que también puedas hacerme instrumento Tuyo para llegar a otros.<br>
+      Enséñame a estar atento, a acercarme sin miedo, a escuchar y a compartir con sencillez todo lo que he encontrado en Ti.<br>
+      Hoy quiero aprender a ser tu discípulo, no solo con mis palabras, sino también con mis decisiones y con la manera en que vivo cada día.`
   }
 }
 
